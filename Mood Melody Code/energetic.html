@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/arcade-classic" rel="stylesheet">
+    <title>Mood Melody</title>
+</head>
+
+<body class="energetic">
+     <!--Section Header-->
+     <div class="color-bar">CHERYNARI</div>
+     <img src="images/yellowwave.png" alt="Energetic Wave" class="waves">
+
+    <!--Section Main-->
+    <img src="images/raio.png" alt="Raio" class="header-image-energetic">
+     <div class="title">Mood Melody</div>
+     <div class="subtitle">A playlist to complement your mood</div>
+
+    <!--Section Buttons-->
+    <div class="mood-buttons-energetic">
+        <a href="happy.html"><button>Happy</button> </a> 
+        <a href="sad.html"><button>Sad</button> </a>
+        <a href="chill.html"><button>Chill</button> </a>
+        <a href="index.html"><button>Energetic</button> </a>
+        <a href="romantic.html"><button>Romantic</button> </a>
+        <a href="nostalgic.html"><button>Nostalgic</button></a>
+     </div>
+ 
+
+    <!-- Section Body -->
+    <div class="playlist-section">
+        <iframe id="spotify-player" style="border-radius:12px" 
+            src="https://open.spotify.com/embed/playlist/37i9dQZF1EIcVD7Tg8a0MY?" 
+            width="100%" 
+            height="380" 
+            frameborder="0" 
+            allowfullscreen 
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+    </div>
+    <button class="music-button" onclick="playPlaylist()">Go to Spotify</button>
+
+    <script>
+    function playPlaylist() {
+     window.open("https://open.spotify.com/playlist/37i9dQZF1EIcVD7Tg8a0MY?", "_blank");
+    }
+    </script>
+
+     <!--Images Around the Page--> 
+     <img src="images/fireheart.png" alt="Fire Heart" class="fireheart">
+     <img src="images/splash.png" alt="Splash" class="splash">
+     <img src="images/dancing.png" alt="Dancing" class="dancing">
+
+
+    <!--Section End-->
+    <div class="ending">Made by Tatiana Sousa</div>
+</body>    
+</html>

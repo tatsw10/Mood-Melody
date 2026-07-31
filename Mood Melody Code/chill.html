@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/arcade-classic" rel="stylesheet">
+    <title>Mood Melody</title>
+</head>
+
+<body class="chill">
+     <!--Section Header-->
+     <div class="color-bar">CHERYNARI</div>
+     <img src="images/chillwave.png" alt="Chill Wave" class="waves">
+
+     <!--Section Main-->
+     <img src="images/capi.png" alt="Capibara" class="header-image-chill">
+     <div class="title">Mood Melody</div>
+     <div class="subtitle">A playlist to complement your mood</div>
+
+    <!--Section Buttons-->
+    <div class="mood-buttons-chill">
+        <a href="happy.html"><button>Happy</button> </a> 
+        <a href="sad.html"><button>Sad</button> </a>
+        <a href="index.html"><button>Chill</button> </a>
+        <a href="energetic.html"><button>Energetic</button> </a>
+        <a href="romantic.html"><button>Romantic</button> </a>
+        <a href="nostalgic.html"><button>Nostalgic</button></a>
+     </div>
+ 
+
+
+    <!-- Section Body -->
+    <div class="playlist-section">
+        <iframe id="spotify-player" style="border-radius:12px" 
+            src="https://open.spotify.com/embed/playlist/1kP7p1pYQ8SBixphVEpTWI?" 
+            width="100%" 
+            height="380" 
+            frameborder="0" 
+            allowfullscreen 
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture">
+        </iframe>
+    </div>
+    <button class="music-button" onclick="playPlaylist()">Go to Spotify</button>
+
+    <script>
+    function playPlaylist() {
+     window.open("https://open.spotify.com/playlist/1kP7p1pYQ8SBixphVEpTWI?", "_blank");
+    }
+    </script>
+
+    <!--Images Around the Page--> 
+    <img src="images/sunset.png" alt="Sunset" class="sunset">
+    <img src="images/tea.png" alt="Tea" class="tea">
+    <img src="images/pctea.png" alt="PC Tea" class="pctea">
+
+   <!--Section End-->
+   <div class="ending">Made by Tatiana Sousa</div>
+</body>    
+</html>
